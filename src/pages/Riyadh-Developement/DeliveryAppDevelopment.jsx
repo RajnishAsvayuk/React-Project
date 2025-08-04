@@ -15,6 +15,7 @@ import Group_168 from "../../Images/Group-168.webp";
 import ExperienceCard from "../../Components/RiyadhDev/ExperienceCard";
 import { PiEscalatorUpFill } from "react-icons/pi";
 import { FaHandshake } from "react-icons/fa6";
+import BannerButton from "../../Components/BannerBtn/BannerButton";
 
 const miniCards = [
   {
@@ -125,12 +126,13 @@ const DeliveryAppDevelopment = () => {
                   for the specific requirements of Riyadh-based businesses and
                   Saudi Arabia in general.
                 </p>
-                <Link to="/contact-us" className="riyadhBtn" data-aos="zoom-in">
-                  <div className="riyadhBtn-icons">
+              <BannerButton
+                  btnTitle="Get In Touch"
+                  blockChainClass="riyadhBtn"
+                  icon={<div className="riyadhBtn-icons">
                     <FaArrowRight />
-                  </div>
-                  <div className="riyadhBtn-title">Get In Touch</div>
-                </Link>
+                  </div>}
+                />
               </div>
 
               <Row className="riyadhRowMini-wrapper">
@@ -239,18 +241,8 @@ const DeliveryAppDevelopment = () => {
                     optimization, order management, and secure payment systems.
                   </li>
                 </ol>
-                <div className="heroBtn mt-3">
-                  <Link
-                    to="/contact-us"
-                    className="d-flex justify-content-between"
-                  >
-                    <div className="btnText px-3 py-3 text-light">
-                      <span>Free Consultation</span>
-                    </div>
-                    <div className="btn_icon px-4 py-2 align-content-center">
-                      <FaChevronRight />
-                    </div>
-                  </Link>
+                <div className=" mt-3">
+                   <BannerButton btnTitle='Free Consultation' />
                 </div>
               </div>
             </div>
@@ -371,16 +363,13 @@ const DeliveryAppDevelopment = () => {
                   />
                 ))}
               </Row>
-              <Link
-                to="/contact-us"
-                className="riyadhBtn text-white"
-                data-aos="zoom-in-up"
-              >
-                <div className="riyadhBtn-icons">
-                  <FaArrowRight />
-                </div>
-                <div className="riyadhBtn-title">Get In Touch</div>
-              </Link>
+              <BannerButton
+                  btnTitle="Get In Touch"
+                  blockChainClass="riyadhBtn text-white"
+                  icon={<div className="riyadhBtn-icons">
+                    <FaArrowRight />
+                  </div>}
+                />
             </div>
           </Container>
         </section>

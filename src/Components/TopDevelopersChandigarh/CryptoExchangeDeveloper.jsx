@@ -19,36 +19,37 @@ import { IoIosStopwatch } from 'react-icons/io';
 import Meta_Component from '../Meta_Component/Meta_Component';
 import PortfolioItem from '../PortfolioItem/PortfolioItem';
 import FAQAccordion from '../../accordian/FAQAccordion'
+import BannerButton from '../BannerBtn/BannerButton';
 
 
 const faqData = [
     {
-      question: "Why should I choose Crypto Exchange Software for my business?",
-      answer:
-        "Crypto exchange software is designed to streamline the management of cryptocurrency transactions, user wallets, and market data. It automates the process of buying, selling, and trading cryptocurrencies, improving efficiency and security. By investing in custom crypto exchange software, you can scale your platform globally and offer a seamless trading experience to your users.",
+        question: "Why should I choose Crypto Exchange Software for my business?",
+        answer:
+            "Crypto exchange software is designed to streamline the management of cryptocurrency transactions, user wallets, and market data. It automates the process of buying, selling, and trading cryptocurrencies, improving efficiency and security. By investing in custom crypto exchange software, you can scale your platform globally and offer a seamless trading experience to your users.",
     },
     {
-      question: "How can a professional crypto exchange software developer help my business grow?",
-      answer:
-        "A skilled crypto exchange software developer will help you create a tailored platform that meets your specific business requirements. From designing user-friendly interfaces to integrating advanced features like payment gateways, market data, and reports, an expert can ensure your exchange system is optimized for success, allowing you to focus on expanding your user base.",
+        question: "How can a professional crypto exchange software developer help my business grow?",
+        answer:
+            "A skilled crypto exchange software developer will help you create a tailored platform that meets your specific business requirements. From designing user-friendly interfaces to integrating advanced features like payment gateways, market data, and reports, an expert can ensure your exchange system is optimized for success, allowing you to focus on expanding your user base.",
     },
     {
-      question: "What is the cost of crypto exchange software development and its features?",
-      answer:
-        "The cost of crypto exchange software development depends on various factors such as the features you require, the complexity of the system, and customization needs. To get an accurate quote, we recommend discussing your requirements with our team. We offer cost-effective solutions tailored to your business goals.",
+        question: "What is the cost of crypto exchange software development and its features?",
+        answer:
+            "The cost of crypto exchange software development depends on various factors such as the features you require, the complexity of the system, and customization needs. To get an accurate quote, we recommend discussing your requirements with our team. We offer cost-effective solutions tailored to your business goals.",
     },
     {
-      question: "Can your crypto exchange software be integrated with other tools and platforms?",
-      answer:
-        "Yes, our crypto exchange software is highly customizable and can be integrated with other tools and platforms such as wallet systems, CRM software, and payment gateways. Integration helps streamline your operations, improve data sharing, and provide a seamless experience for your users.",
+        question: "Can your crypto exchange software be integrated with other tools and platforms?",
+        answer:
+            "Yes, our crypto exchange software is highly customizable and can be integrated with other tools and platforms such as wallet systems, CRM software, and payment gateways. Integration helps streamline your operations, improve data sharing, and provide a seamless experience for your users.",
     },
     {
-      question: "Do you provide post-launch support for crypto exchange software?",
-      answer:
-        "Yes, we offer comprehensive post-launch support to ensure your crypto exchange platform runs smoothly. From troubleshooting issues to implementing updates, our team is available to provide ongoing assistance and ensure the success of your exchange.",
+        question: "Do you provide post-launch support for crypto exchange software?",
+        answer:
+            "Yes, we offer comprehensive post-launch support to ensure your crypto exchange platform runs smoothly. From troubleshooting issues to implementing updates, our team is available to provide ongoing assistance and ensure the success of your exchange.",
     },
-  ];
-  
+];
+
 
 
 const CryptoExchangeDeveloper = () => {
@@ -61,7 +62,7 @@ const CryptoExchangeDeveloper = () => {
             />
 
             <main>
-                <section 
+                <section
                     className='bannerMlm crytoExchange'
                     aria-label='Best Crypto Exchange Development Company in Chandigarh'
                 >
@@ -148,9 +149,10 @@ const CryptoExchangeDeveloper = () => {
                                     <p className="my-3">At Asvayuk Technologies, we specialize in building customized crypto exchange platforms that cater to your unique needs. Our secure and scalable solutions are designed to help you manage and grow your cryptocurrency business with ease.</p>
                                 </div>
                                 <div className="my-5">
-                                    <a className="blue_btn" href="#">Explore Crypto Exchange Solutions!
-                                        <i className="bi bi-chevron-right"></i>
-                                    </a>
+                                    <BannerButton
+                                        btnTitle="Explore Crypto Exchange Solutions!"
+                                        blockChainClass="blue_btn"
+                                    />
                                 </div>
                             </div>
                             <div className="col-lg-6 col-md-65 col-sm-12">
@@ -172,7 +174,7 @@ const CryptoExchangeDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape text-center">
-                                            <FaShieldAlt className='secondary-color' alt='Crypto Exchange App Development Chandigarh'/>
+                                            <FaShieldAlt className='secondary-color' alt='Crypto Exchange App Development Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a>Customized Crypto Exchange Solutions</a>
@@ -186,7 +188,7 @@ const CryptoExchangeDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <IoIosStopwatch alt='Scalable Crypto Trading Solutions Chandigarh'/>
+                                            <IoIosStopwatch alt='Scalable Crypto Trading Solutions Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a>Efficient Delivery</a>
@@ -200,7 +202,7 @@ const CryptoExchangeDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <FaQuestionCircle  alt='Advanced Cryptocurrency Trading Platform Chandigarh'/>
+                                            <FaQuestionCircle alt='Advanced Cryptocurrency Trading Platform Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a>Complete Support</a>
@@ -250,7 +252,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <BsFiletypePsd alt='Smart Contract-Based Crypto Exchange Chandigarh'/>
+                                        <BsFiletypePsd alt='Smart Contract-Based Crypto Exchange Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Centralized Exchanges (CEX)</h3>
                                     <p>Centralized exchanges are managed by a centralized entity. They provide high liquidity, fast transactions, and customer support but require users to trust the exchange with their funds.</p>
@@ -259,7 +261,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdMiscellaneousServices alt='Top Blockchain Developers for Crypto Exchange Chandigarh'/>
+                                        <MdMiscellaneousServices alt='Top Blockchain Developers for Crypto Exchange Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Decentralized Exchanges (DEX)</h3>
                                     <p>Decentralized exchanges operate without a central authority, offering greater control and privacy to users. However, they often have lower liquidity and slower transaction times.</p>
@@ -268,7 +270,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6 d-flex">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaShopify alt='Crypto Exchange Software Development Company Chandigarh'/>
+                                        <FaShopify alt='Crypto Exchange Software Development Company Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Hybrid Exchanges</h3>
                                     <p>Hybrid exchanges combine features of both centralized and decentralized exchanges. They offer the security and privacy of DEXs with the speed and liquidity of CEXs.</p>
@@ -277,7 +279,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdIntegrationInstructions alt='Best Crypto Exchange Development Company in Chandigarh'/>
+                                        <MdIntegrationInstructions alt='Best Crypto Exchange Development Company in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Peer-to-Peer (P2P) Exchanges</h3>
                                     <p>Peer-to-peer exchanges allow users to trade directly with each other. They provide an added layer of privacy and control, but can be less user-friendly and more time-consuming.</p>
@@ -286,7 +288,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaComputer alt='Crypto Exchange Developers in Chandigarh'/>
+                                        <FaComputer alt='Crypto Exchange Developers in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Crypto-to-Crypto Exchanges</h3>
                                     <p>Crypto-to-crypto exchanges focus solely on the exchange of one cryptocurrency for another, rather than integrating fiat currencies. They often serve more experienced traders.</p>
@@ -295,7 +297,7 @@ const CryptoExchangeDeveloper = () => {
                             <div className="col-lg-4 col-md-6 d-flex">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <GrSupport alt='Best Crypto Trading Platform Development Chandigarh'/>
+                                        <GrSupport alt='Best Crypto Trading Platform Development Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Fiat-to-Crypto Exchanges</h3>
                                     <p>Fiat-to-crypto exchanges allow users to buy and sell cryptocurrencies using traditional fiat currencies, such as USD, EUR, or GBP, providing greater accessibility for newcomers.</p>
@@ -350,7 +352,7 @@ const CryptoExchangeDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaSearch className="icon-md text-white" alt='Top Crypto Exchange Developers in Chandigarh, Panchkula & Mohali'/>
+                                                    <FaSearch className="icon-md text-white" alt='Top Crypto Exchange Developers in Chandigarh, Panchkula & Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">1</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -365,7 +367,7 @@ const CryptoExchangeDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaBullseye className="icon-md text-white" alt='Blockchain-Powered Crypto Exchange Solutions in Chandigarh, Panchkula & Mohali'/>
+                                                    <FaBullseye className="icon-md text-white" alt='Blockchain-Powered Crypto Exchange Solutions in Chandigarh, Panchkula & Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">2</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -380,7 +382,7 @@ const CryptoExchangeDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaMugHot className="icon-md text-white" alt='Leading Cryptocurrency Exchange Development Services in Chandigarh, Panchkula & Mohali'/>
+                                                    <FaMugHot className="icon-md text-white" alt='Leading Cryptocurrency Exchange Development Services in Chandigarh, Panchkula & Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">3</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -395,7 +397,7 @@ const CryptoExchangeDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaRocket className="icon-md text-white" alt='Top Crypto Exchange Developers in Chandigarh, Panchkula & Mohali'/>
+                                                    <FaRocket className="icon-md text-white" alt='Top Crypto Exchange Developers in Chandigarh, Panchkula & Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">4</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -413,7 +415,7 @@ const CryptoExchangeDeveloper = () => {
                         </Row>
                     </Container>
                 </section>
-               <FAQAccordion title="Frequently Asked Questions (FAQs) About Crypto Exchange Software Development" faqs={faqData}/>
+                <FAQAccordion title="Frequently Asked Questions (FAQs) About Crypto Exchange Software Development" faqs={faqData} />
             </main>
 
         </>

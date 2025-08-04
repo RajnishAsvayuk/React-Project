@@ -19,6 +19,7 @@ import { IoIosStopwatch } from 'react-icons/io';
 import Meta_Component from '../Meta_Component/Meta_Component';
 import PortfolioItem from '../PortfolioItem/PortfolioItem';
 import FAQAccordion from '../../accordian/FAQAccordion'
+import BannerButton from '../BannerBtn/BannerButton';
 
 
 const faqData = [
@@ -145,9 +146,10 @@ const SmartContract = () => {
                                     <p className="my-3">Asvayuk Technologies offers top-tier smart contract solutions to automate processes and ensure secure, transparent transactions. Our developers craft custom blockchain applications that drive innovation and efficiency.</p>
                                 </div>
                                 <div className="my-5">
-                                    <a className="blue_btn" href="#">Explore Smart Contract Solutions!
-                                        <i className="bi bi-chevron-right"></i>
-                                    </a>
+                                       <BannerButton
+                                        btnTitle="Explore Smart Contract Solutions!"
+                                        blockChainClass="blue_btn"
+                                    />
                                 </div>
                             </div>
                             <div className="col-lg-6 col-md-65 col-sm-12">

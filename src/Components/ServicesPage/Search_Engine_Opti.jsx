@@ -104,7 +104,7 @@ const Search_Engine_Opti = () => {
               </Col>
               <Col lg={6} md={6} className="col-12">
                 <div className="peformance_card1_right-sec">
-                  <img src={c18} alt="best SEO Services in Chandigarh"/>
+                  <img src={c18} alt="best SEO Services in Chandigarh" />
                 </div>
               </Col>
             </Row>
@@ -262,37 +262,39 @@ const Search_Engine_Opti = () => {
             <div className="search-engine-imgs">
               <Row className="gy-5 mt-3 text-center">
                 <Col lg={3} md={6}>
-                  <img src={Google_logo} alt="SEO Companies of Chandigarh"/>
+                  <img src={Google_logo} alt="SEO Companies of Chandigarh" />
                 </Col>
                 <Col lg={3} md={6}>
-                  <img src={ahrefs} alt="search engine optimizer"/>
+                  <img src={ahrefs} alt="search engine optimizer" />
                 </Col>
                 <Col lg={3} md={6}>
-                  <img src={c20} alt="best seo expert in chandigarh"/>
+                  <img src={c20} alt="best seo expert in chandigarh" />
                 </Col>
                 <Col lg={3} md={6}>
-                  <img src={adobe} alt="Website SEO provider in chandigarh"/>
+                  <img src={adobe} alt="Website SEO provider in chandigarh" />
                 </Col>
               </Row>
               <div className="text-center  search-engine_last_row ">
                 <Row className="gy-5 gx-5 gap-3">
                   <Col lg={3} md={6}>
-                    <img src={Semrush} alt="high rank seo website creator in chandigarh"/>
+                    <img src={Semrush} alt="high rank seo website creator in chandigarh" />
                   </Col>
                   <Col lg={3} md={6}>
-                    <img src={Moz_logo} alt="Digital marketing services in Chandigarh"/>
+                    <img src={Moz_logo} alt="Digital marketing services in Chandigarh" />
                   </Col>
                   <Col lg={3} md={6}>
-                    <img src={Bing_1} alt="Top seo companies in chandigarh"/>
+                    <img src={Bing_1} alt="Top seo companies in chandigarh" />
                   </Col>
                 </Row>
               </div>
             </div>
 
-            <div className="search-engine-button mt-5 text-center">
-              <a href="#">
-                <button type="button">Get A Free SEO Audit</button>
-              </a>
+            <div className="w-100 d-flex justify-content-center align-items-center">
+
+              <BannerButton
+                btnTitle="Get A Free SEO Audit"
+                blockChainClass="d-inline-block search-engine-button mt-5 text-center"
+              />
             </div>
           </Container>
         </section>
@@ -473,7 +475,7 @@ const Search_Engine_Opti = () => {
             </Col>
           </Row>
         </Container>
-    
+
 
         <section className="software-sec">
           <Container>

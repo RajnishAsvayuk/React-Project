@@ -8,6 +8,7 @@ import c12 from "../../Images/c12.webp";
 import c13 from "../../Images/c13.webp";
 import ExperienceCard from "../../Components/RiyadhDev/ExperienceCard";
 import { MdOnlinePrediction, MdPayment } from "react-icons/md";
+import BannerButton from "../../Components/BannerBtn/BannerButton";
 
 const miniCards = [
   {
@@ -113,12 +114,13 @@ const EcommerceDevelopments = () => {
                   launching a new venture or expanding your digital footprint,
                   our expert team is here to turn your vision into reality.
                 </p>
-                <Link to="/contact-us" className="riyadhBtn" data-aos="zoom-in">
-                  <div className="riyadhBtn-icons">
+                <BannerButton
+                  btnTitle="Get In Touch"
+                  blockChainClass="riyadhBtn"
+                  icon={<div className="riyadhBtn-icons">
                     <FaArrowRight />
-                  </div>
-                  <div className="riyadhBtn-title">Get In Touch</div>
-                </Link>
+                  </div>}
+                />
               </div>
 
               <Row className="riyadhRowMini-wrapper">
@@ -217,18 +219,8 @@ const EcommerceDevelopments = () => {
                     technologies to ensure your platform is protected, fast, and
                     ready to scale.
                   </li>
-                  <div className="heroBtn mt-3">
-                    <Link
-                      to="/contact-us"
-                      className="d-flex justify-content-between"
-                    >
-                      <div className="btnText px-3 py-3 text-light">
-                        <span>Free Consultation</span>
-                      </div>
-                      <div className="btn_icon px-4 py-2 align-content-center">
-                        <FaChevronRight />
-                      </div>
-                    </Link>
+                  <div className=" mt-3">
+                  <BannerButton btnTitle='Free Consultation' />
                   </div>
                 </ol>
               </div>
@@ -283,16 +275,13 @@ const EcommerceDevelopments = () => {
                   />
                 ))}
               </Row>
-              <Link
-                to="/contact-us"
-                className="riyadhBtn text-white"
-                data-aos="zoom-in-up"
-              >
-                <div className="riyadhBtn-icons">
-                  <FaArrowRight />
-                </div>
-                <div className="riyadhBtn-title">Get In Touch</div>
-              </Link>
+              <BannerButton
+                  btnTitle="Get In Touch"
+                  blockChainClass="riyadhBtn text-white"
+                  icon={<div className="riyadhBtn-icons">
+                    <FaArrowRight />
+                  </div>}
+                />
             </div>
           </Container>
         </section>

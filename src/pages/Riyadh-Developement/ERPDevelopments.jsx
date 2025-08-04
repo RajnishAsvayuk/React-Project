@@ -15,6 +15,7 @@ import work2 from "../../Images/larawk3.jpg";
 import { MdSettingsApplications } from "react-icons/md";
 import { PiEscalatorUpFill } from "react-icons/pi";
 import { FaHandshake } from "react-icons/fa6";
+import BannerButton from "../../Components/BannerBtn/BannerButton";
 
 const miniCards = [
   {
@@ -88,12 +89,13 @@ const ERPDevelopments = () => {
                   business needs. Our experts guarantee to automate your
                   operations, enhance productivity, and grow your business.
                 </p>
-                <Link to="/contact-us" className="riyadhBtn" data-aos="zoom-in">
-                  <div className="riyadhBtn-icons">
+                <BannerButton
+                  btnTitle="Get In Touch"
+                  blockChainClass="riyadhBtn"
+                  icon={<div className="riyadhBtn-icons">
                     <FaArrowRight />
-                  </div>
-                  <div className="riyadhBtn-title">Get In Touch</div>
-                </Link>
+                  </div>}
+                />
               </div>
 
               <Row className="riyadhRowMini-wrapper">
@@ -164,18 +166,8 @@ const ERPDevelopments = () => {
                     solutions.
                   </p>
 
-                  <div className="heroBtn mt-3">
-                    <Link
-                      to="/contact-us"
-                      className="d-flex justify-content-between"
-                    >
-                      <div className="btnText px-3 py-3 text-light">
-                        <span>Free Consultation</span>
-                      </div>
-                      <div className="btn_icon px-4 py-2 align-content-center">
-                        <FaChevronRight />
-                      </div>
-                    </Link>
+                  <div className=" mt-3">
+                      <BannerButton btnTitle='Free Consultation' />
                   </div>
                 </div>
               </div>

@@ -21,7 +21,10 @@ import caseLogo6 from '../../Images/SpiceTribe_logo.webp'
 import caseLogo7 from '../../Images/bookmytask_logo.webp'
 import caseLogo8 from '../../Images/kre.webp'
 import Meta_Component from '../Meta_Component/Meta_Component'
-
+import layerx from '../../Images/layerX.webp';
+import btCash from '../../Images/btCash.webp';
+import layerlogo from '../../Images/layerLogo.jpg';
+import rel20 from '../../Images/rel20.png';
 
 function CaseStudies() {
     return (
@@ -76,6 +79,9 @@ function CaseStudies() {
 
                         <CaseCard caseLogo={caseLogo8} caseTitle='Explore our exquisite collection of pearls jewellery and find your perfect piece today!' tools1='shopify Development' tools2='User journey' tools3='UX Writing' countryName='California' url='/case-studies/kreshya' btnTitle='View Case Study' caseImg={caseStu6} cardChild='card_child_1 card_child_8' cardImgClass='card_img card_img8' />
 
+                        <CaseCard caseLogo={layerlogo} caseTitle='Welcome To LayerEx – Your Gateway To Seamless Crypto Trading!' tools1='shopify Development' tools2='User journey' tools3='UX Writing' countryName='California' url='/case-studies/layerx' btnTitle='View Case Study' caseImg={layerx} cardChild='card_child_1 card_child_9' cardImgClass='card_img card_img9' />    
+
+                        <CaseCard caseLogo={rel20} caseTitle='MTHT Token Listing' tools1='shopify Development' tools2='User journey' tools3='UX Writing' countryName='California' url='/case-studies/kreshya' btnTitle='View Case Study' caseImg={btCash} cardChild='card_child_1 card_child_10' cardImgClass='card_img card_img10' />
                     </Container>
                 </section>
             </main>

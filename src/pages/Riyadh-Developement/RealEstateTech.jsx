@@ -586,19 +586,6 @@ const RealEstateTech = () => {
                     that boost sales and simplify operations.
                   </p>
 
-                  <div className="heroBtn mt-3">
-                    <Link
-                      to="/contact-us"
-                      className="d-flex justify-content-between"
-                    >
-                      <div className="btnText px-3 py-3 text-light">
-                        <span>Get a Free Real Estate Tech Consultation</span>
-                      </div>
-                      <div className="btn_icon px-4 py-2 align-content-center">
-                        <FaChevronRight />
-                      </div>
-                    </Link>
-                  </div>
                 </div>
               </div>
 

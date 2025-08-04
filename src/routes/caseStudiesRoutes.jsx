@@ -9,6 +9,8 @@ import {
   Bookmytask,
   Kreshya,
 } from "../Components";
+import Layerx from "../Components/SingleCaseStudiesPages/Layerx";
+import OpenSea from "../Components/SingleCaseStudiesPages/OpenSea";
 
 export const caseStudiesRoutes = [
   { path: "/case-studies", element: <CaseStudies /> },
@@ -23,4 +25,6 @@ export const caseStudiesRoutes = [
   { path: "/case-studies/spicetribe", element: <Spicetribe /> },
   { path: "/case-studies/bookmytask", element: <Bookmytask /> },
   { path: "/case-studies/kreshya", element: <Kreshya /> },
+    { path: "/case-studies/layerx", element: <Layerx /> },
+    { path: "/case-studies/opensea", element: <OpenSea /> },
 ];

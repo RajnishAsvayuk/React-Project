@@ -3,23 +3,30 @@ import { Link, useLocation } from "react-router-dom";
 import "../../App.css";
 import check from "../../Images/check.webp";
 import { FaChevronRight } from "react-icons/fa";
+import { useState } from "react";
+import { Modal } from "react-bootstrap";
 
-function KeyPointSection({ 
-    keyHeading, 
-    keyPara, 
-    keyPoint1, 
-    keyPoint2, 
-    keyPoint3, 
-    keyPoint4, 
-    keyPoint5, 
-    url, 
-    btnTitle, 
-    Group105518, 
+function KeyPointSection({
+    keyHeading,
+    keyPara,
+    keyPoint1,
+    keyPoint2,
+    keyPoint3,
+    keyPoint4,
+    keyPoint5,
+
+    btnTitle,
+    Group105518,
     hideKeyPoints,
     altTags = {} // ✅ Dynamic alt tags
 }) {
     const location = useLocation();
     const checkShow = ["/performance"];
+
+    const [show, setShow] = useState(false);
+
+    const handleClose = () => setShow(false);
+    const handleShow = () => setShow(true);
 
     return (
         <section className="low-code-sec-tool">
@@ -40,9 +47,9 @@ function KeyPointSection({
                                                 <li key={index} className="d-flex gap-1 py-1">
                                                     {!checkShow.includes(location.pathname) && (
                                                         <span>
-                                                            <img 
-                                                                src={check} 
-                                                                alt={!hideKeyPoints ? altTags[`check${index + 1}`] || "" : ""} 
+                                                            <img
+                                                                src={check}
+                                                                alt={!hideKeyPoints ? altTags[`check${index + 1}`] || "" : ""}
                                                             />
                                                         </span>
                                                     )}
@@ -55,23 +62,36 @@ function KeyPointSection({
                             </div>
 
                             <div className="heroBtn">
-                                <Link to={url} className="d-flex  justify-content-between">
+                                <div
+                                    className="d-flex justify-content-between"
+                                    onClick={handleShow}  // ✅ modal open
+                                    style={{ cursor: "pointer" }} // ✅ optional
+                                >
                                     <div className="btnText px-3 py-3 text-light">
                                         <span>{btnTitle}</span>
                                     </div>
                                     <div className="btn_icon px-4 py-2 align-content-center">
                                         <FaChevronRight />
                                     </div>
-                                </Link>
+                                </div>
                             </div>
+
+                            <Modal show={show} onHide={handleClose} size="lg">
+                                <Modal.Header closeButton></Modal.Header>
+                                <Modal.Body>
+                                    <div className='overflow-hidden w-100 h-100'>
+                                        <iframe width="100%" height="510px" src="https://crm.asvayuktech.com/forms/wtl/a5631df056d39b1643e1dbdad5c65bca" className=' rounded-5' allowfullscreen style={{ background: 'transparent' }}></iframe>
+                                    </div>
+                                </Modal.Body>
+                            </Modal>
                         </div>
 
                         <div className="col-lg-6 text-end">
                             <div className="tool-img">
-                                <img 
-                                    src={Group105518} 
-                                    alt={altTags?.Group105518 || ""} 
-                                    className="img-fluid mt-5" 
+                                <img
+                                    src={Group105518}
+                                    alt={altTags?.Group105518 || ""}
+                                    className="img-fluid mt-5"
                                 />
                             </div>
                         </div>

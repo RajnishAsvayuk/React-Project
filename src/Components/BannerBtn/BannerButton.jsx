@@ -5,7 +5,7 @@ import React, { useState } from 'react';
 import { Modal, Row } from 'react-bootstrap';
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaLocationDot, FaPhone, FaXTwitter } from 'react-icons/fa6';
 import { MdMail } from 'react-icons/md';
-function BannerButton({ btnTitle, url }) {
+function BannerButton({ btnTitle, url, blockChainClass, icon }) {
 
   const [show, setShow] = useState(false);
 
@@ -25,17 +25,24 @@ function BannerButton({ btnTitle, url }) {
   };
   return (
     <>
-        <div className="heroBtn">
+        <div className={blockChainClass ? blockChainClass : "heroBtn"}>
           <Link to={url} className="d-flex  justify-content-between" onClick={(e) => {
             e.preventDefault();
             handleShow();
           }}>
-            <div className="btnText px-3 py-3 text-light">
+            {blockChainClass ? (
+               <span className='d-flex align-items-center gap-2'>{icon}{btnTitle}</span>
+            ) : (
+              <>
+              <div className="btnText px-3 py-3 text-light">
               <span>{btnTitle}</span>
             </div>
             <div className="btn_icon px-4 py-2 align-content-center">
               <FaChevronRight />
             </div>
+              </>
+            )}
+            
           </Link>
         </div>
         

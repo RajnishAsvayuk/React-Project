@@ -20,33 +20,34 @@ import { FaStore } from "react-icons/fa6";
 import Meta_Component from '../Meta_Component/Meta_Component';
 import PortfolioItem from '../PortfolioItem/PortfolioItem';
 import FAQAccordion from '../../accordian/FAQAccordion'
+import BannerButton from '../BannerBtn/BannerButton';
 
 const faqData = [
     {
-      question: "Why should I choose Asvayuk Technologies for Shopify web development services in Chandigarh?",
-      answer: "At Asvayuk Technologies, we combine creative design with technical expertise to build high-quality Shopify stores. Our team ensures a seamless user experience, mobile responsiveness, SEO-optimized solutions, and the latest Shopify technology integration."
+        question: "Why should I choose Asvayuk Technologies for Shopify web development services in Chandigarh?",
+        answer: "At Asvayuk Technologies, we combine creative design with technical expertise to build high-quality Shopify stores. Our team ensures a seamless user experience, mobile responsiveness, SEO-optimized solutions, and the latest Shopify technology integration."
     },
     {
-      question: "How much does Shopify website development cost in Chandigarh?",
-      answer: "The cost varies based on design complexity, features & integrations, and project scope. We offer affordable and customized Shopify development solutions, ensuring you get the best value for your investment."
+        question: "How much does Shopify website development cost in Chandigarh?",
+        answer: "The cost varies based on design complexity, features & integrations, and project scope. We offer affordable and customized Shopify development solutions, ensuring you get the best value for your investment."
     },
     {
-      question: "How long does it take to develop a Shopify website?",
-      answer: "The development time depends on the complexity and features required. A basic Shopify store can take 2-4 weeks, while a more complex store with custom features may take longer. We work closely with our clients to deliver the project on time without compromising on quality."
+        question: "How long does it take to develop a Shopify website?",
+        answer: "The development time depends on the complexity and features required. A basic Shopify store can take 2-4 weeks, while a more complex store with custom features may take longer. We work closely with our clients to deliver the project on time without compromising on quality."
     },
     {
-      question: "Do you offer Shopify website maintenance services?",
-      answer: "Yes, Asvayuk Technologies provides comprehensive Shopify website maintenance services in Chandigarh. We offer ongoing support, updates, and troubleshooting to ensure your Shopify store remains up-to-date and performs optimally."
+        question: "Do you offer Shopify website maintenance services?",
+        answer: "Yes, Asvayuk Technologies provides comprehensive Shopify website maintenance services in Chandigarh. We offer ongoing support, updates, and troubleshooting to ensure your Shopify store remains up-to-date and performs optimally."
     },
     {
-      question: "Can you integrate third-party apps into my Shopify store?",
-      answer: "Yes, our Shopify development experts in Chandigarh are skilled at integrating third-party apps and tools into your Shopify store. Whether you need payment gateways, inventory management, or marketing tools, we can integrate apps to enhance your store’s functionality."
+        question: "Can you integrate third-party apps into my Shopify store?",
+        answer: "Yes, our Shopify development experts in Chandigarh are skilled at integrating third-party apps and tools into your Shopify store. Whether you need payment gateways, inventory management, or marketing tools, we can integrate apps to enhance your store’s functionality."
     },
     {
-      question: "Do you offer Shopify website development services in Mohali?",
-      answer: "Yes, we offer Shopify website development services in Mohali as well. As a leading Shopify web development company in Chandigarh, we extend our services to businesses in Mohali and surrounding areas, providing top-quality Shopify website design and development solutions."
+        question: "Do you offer Shopify website development services in Mohali?",
+        answer: "Yes, we offer Shopify website development services in Mohali as well. As a leading Shopify web development company in Chandigarh, we extend our services to businesses in Mohali and surrounding areas, providing top-quality Shopify website design and development solutions."
     }
-  ];
+];
 
 
 const ShopifyDeveloper = () => {
@@ -153,10 +154,10 @@ const ShopifyDeveloper = () => {
                                     <p className="my-3">When it comes to Shopify website development in Chandigarh, Asvayuk Technologies stands out as a trusted provider. We offer comprehensive Shopify development services in Chandigarh, from initial design to ongoing store maintenance. Whether you need a custom Shopify store, theme modifications, or app integrations, our Shopify development agency in Chandigarh has the expertise to deliver it all. We understand that every business is unique, and that’s why we provide tailored Shopify development solutions that align with your business goals.</p>
                                 </div>
                                 <div className="my-5">
-                                    <a className="blue_btn" href="#">Hire Shopify Developers!
-
-                                        <i className="bi bi-chevron-right"></i>
-                                    </a>
+                                    <BannerButton
+                                        btnTitle="Hire Shopify Developers!"
+                                        blockChainClass="blue_btn"
+                                    />
                                 </div>
                             </div>
                             <div className="col-lg-6 col-md-6 col-sm-12">
@@ -179,7 +180,7 @@ const ShopifyDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <FaShieldAlt className='secondary-color' alt='Best Shopify Website Design Company in Chandigarh'/>
+                                            <FaShieldAlt className='secondary-color' alt='Best Shopify Website Design Company in Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Quality Service</a>
@@ -192,7 +193,7 @@ const ShopifyDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <IoIosStopwatch alt='Top Shopify Development Agency in Panchkula'/>
+                                            <IoIosStopwatch alt='Top Shopify Development Agency in Panchkula' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">On-Time Delivery</a>
@@ -206,7 +207,7 @@ const ShopifyDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <FaQuestionCircle alt='Expert Shopify Website Designers in Mohali'/>
+                                            <FaQuestionCircle alt='Expert Shopify Website Designers in Mohali' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Support </a>
@@ -259,7 +260,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6 my-0">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">
                                     <div className='service-icon'>
-                                        <FaStore alt='Professional Shopify Web Developers in Chandigarh'/>
+                                        <FaStore alt='Professional Shopify Web Developers in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Shopify Store Design & Development
                                     </h3>
@@ -270,7 +271,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">.
                                     <div className='service-icon'>
-                                        <MdMiscellaneousServices alt='Custom Shopify Store Development in Panchkula'/>
+                                        <MdMiscellaneousServices alt='Custom Shopify Store Development in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Shopify Theme Customization
                                     </h3>
@@ -281,7 +282,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">
                                     <div className='service-icon'>
-                                        <FaShopify alt='Leading Shopify E-commerce Developers in Mohali'/>
+                                        <FaShopify alt='Leading Shopify E-commerce Developers in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Shopify App Development
                                     </h3>
@@ -292,7 +293,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">
                                     <div className='service-icon'>
-                                        <MdIntegrationInstructions alt='Affordable Shopify Website Services in Chandigarh'/>
+                                        <MdIntegrationInstructions alt='Affordable Shopify Website Services in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Shopify Store Setup</h3>
                                     <p className="">Hire Shopify Expert to seamlessly integrate multiple payment gateways, CMS, or other third-party APIs relevant to your business model and requirements.
@@ -302,7 +303,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">
                                     <div className='service-icon'>
-                                        <FaComputer alt='Responsive Shopify Website Design in Panchkula'/>
+                                        <FaComputer alt='Responsive Shopify Website Design in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Shopify Store Maintenance
                                     </h3>
@@ -313,7 +314,7 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative h-75 d-flex flex-column pb-2">
                                     <div className='service-icon'>
-                                        <GrOptimize alt='Trusted Shopify Website Development in Mohali'/>
+                                        <GrOptimize alt='Trusted Shopify Website Development in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Shopify SEO Services
                                     </h3>
@@ -366,11 +367,11 @@ const ShopifyDeveloper = () => {
                             <div className="col-lg-6">
                                 <div className="section-title">
                                     <h2 className="font_36 font_weight_semi_bold text-capitalize mb-0 mt-xl-3 text-white text-start">
-                                    "Leading Shopify Website Design & Development Company in Chandigarh – Asvayuk Technologies"</h2>
+                                        "Leading Shopify Website Design & Development Company in Chandigarh – Asvayuk Technologies"</h2>
                                 </div>
                                 <div className="about-item text-white">
                                     <p className='text-white'>
-                                    As one of the top Shopify website design companies in Chandigarh, Asvayuk Technologies Private Ltd. offers unparalleled expertise in Shopify development. Whether you’re looking to build a new e-commerce store, revamp your existing one, or need expert assistance in Shopify development, we are here to help. Our team of Shopify web developers in Chandigarh is committed to delivering high-quality, user-friendly, and SEO-optimized Shopify stores that help your business thrive in the competitive online marketplace.
+                                        As one of the top Shopify website design companies in Chandigarh, Asvayuk Technologies Private Ltd. offers unparalleled expertise in Shopify development. Whether you’re looking to build a new e-commerce store, revamp your existing one, or need expert assistance in Shopify development, we are here to help. Our team of Shopify web developers in Chandigarh is committed to delivering high-quality, user-friendly, and SEO-optimized Shopify stores that help your business thrive in the competitive online marketplace.
                                     </p>
                                     <p className="font_16 text-white">Contact us today to get started with your Shopify development project and elevate your online store with professional Shopify web development services in Chandigarh!</p>
                                 </div>
@@ -393,7 +394,7 @@ const ShopifyDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaSearch className="icon-md text-white" alt='Top-Rated Shopify Designers in Chandigarh'/>
+                                                    <FaSearch className="icon-md text-white" alt='Top-Rated Shopify Designers in Chandigarh' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">1</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -408,7 +409,7 @@ const ShopifyDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaBullseye className="icon-md text-white" alt='Scalable Shopify E-commerce Solutions in Panchkula'/>
+                                                    <FaBullseye className="icon-md text-white" alt='Scalable Shopify E-commerce Solutions in Panchkula' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">2</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -423,7 +424,7 @@ const ShopifyDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaMugHot className="icon-md text-white" alt='SEO-Friendly Shopify Stores in Mohali'/>
+                                                    <FaMugHot className="icon-md text-white" alt='SEO-Friendly Shopify Stores in Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">3</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -438,7 +439,7 @@ const ShopifyDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaRocket className="icon-md text-white" alt='Top Shopify Development Agency in Panchkula'/>
+                                                    <FaRocket className="icon-md text-white" alt='Top Shopify Development Agency in Panchkula' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">4</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>

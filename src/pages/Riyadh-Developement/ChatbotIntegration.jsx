@@ -599,18 +599,8 @@ const ChatbotIntegration = () => {
                     that boosts satisfaction and efficiency.
                   </p>
 
-                  <div className="heroBtn mt-3">
-                    <Link
-                      to="/contact-us"
-                      className="d-flex justify-content-between"
-                    >
-                      <div className="btnText px-3 py-3 text-light">
-                        <span>Request Chatbot Consultation</span>
-                      </div>
-                      <div className="btn_icon px-4 py-2 align-content-center">
-                        <FaChevronRight />
-                      </div>
-                    </Link>
+                  <div className=" mt-3">
+                    <BannerButton btnTitle='Request Chatbot Consultation' />
                   </div>
                 </div>
               </div>

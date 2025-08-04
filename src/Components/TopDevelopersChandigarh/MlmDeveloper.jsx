@@ -19,35 +19,36 @@ import { IoIosStopwatch } from 'react-icons/io';
 import Meta_Component from '../Meta_Component/Meta_Component';
 import PortfolioItem from '../PortfolioItem/PortfolioItem';
 import FAQAccordion from '../../accordian/FAQAccordion'
+import BannerButton from '../BannerBtn/BannerButton';
 
 const faqData = [
     {
-      question: "Why should I choose MLM Software for my business?",
-      answer:
-        "MLM software is designed to streamline the management of network marketing businesses. It offers automated solutions for managing members, commissions, payouts, and downlines, ensuring a smooth and efficient operation. By investing in custom MLM software, you can scale your business globally, improve transparency, and reduce administrative work.",
+        question: "Why should I choose MLM Software for my business?",
+        answer:
+            "MLM software is designed to streamline the management of network marketing businesses. It offers automated solutions for managing members, commissions, payouts, and downlines, ensuring a smooth and efficient operation. By investing in custom MLM software, you can scale your business globally, improve transparency, and reduce administrative work.",
     },
     {
-      question: "How can a professional MLM software developer help my business grow?",
-      answer:
-        "A skilled MLM software developer will help you create a tailored MLM system that meets your specific business requirements. From designing user-friendly interfaces to integrating advanced features like payment gateways, lead management, and reports, an expert can ensure your MLM system is optimized for success, allowing you to focus on growing your network.",
+        question: "How can a professional MLM software developer help my business grow?",
+        answer:
+            "A skilled MLM software developer will help you create a tailored MLM system that meets your specific business requirements. From designing user-friendly interfaces to integrating advanced features like payment gateways, lead management, and reports, an expert can ensure your MLM system is optimized for success, allowing you to focus on growing your network.",
     },
     {
-      question: "What is the cost of MLM software development and its features?",
-      answer:
-        "The cost of MLM software development depends on various factors such as the features you require, the complexity of the system, and customization needs. To get an accurate quote, we recommend discussing your requirements with our team. We offer cost-effective solutions tailored to your business goals.",
+        question: "What is the cost of MLM software development and its features?",
+        answer:
+            "The cost of MLM software development depends on various factors such as the features you require, the complexity of the system, and customization needs. To get an accurate quote, we recommend discussing your requirements with our team. We offer cost-effective solutions tailored to your business goals.",
     },
     {
-      question: "Can your MLM software be integrated with other tools and platforms?",
-      answer:
-        "Yes, our MLM software is highly customizable and can be integrated with other tools and platforms such as CRM systems, email marketing software, and payment gateways. Integration helps streamline your operations, improve data sharing, and provide a seamless experience for your users.",
+        question: "Can your MLM software be integrated with other tools and platforms?",
+        answer:
+            "Yes, our MLM software is highly customizable and can be integrated with other tools and platforms such as CRM systems, email marketing software, and payment gateways. Integration helps streamline your operations, improve data sharing, and provide a seamless experience for your users.",
     },
     {
-      question: "Do you provide post-launch support for MLM software?",
-      answer:
-        "Yes, we offer comprehensive post-launch support to ensure your MLM software runs smoothly. From troubleshooting issues to implementing updates, our team is available to provide ongoing assistance and ensure the success of your MLM platform.",
+        question: "Do you provide post-launch support for MLM software?",
+        answer:
+            "Yes, we offer comprehensive post-launch support to ensure your MLM software runs smoothly. From troubleshooting issues to implementing updates, our team is available to provide ongoing assistance and ensure the success of your MLM platform.",
     },
-  ];
-  
+];
+
 
 const MlmDeveloper = () => {
     return (
@@ -146,9 +147,10 @@ const MlmDeveloper = () => {
                                     <p className="my-3">At Asvayuk Technologies, we specialize in creating customized MLM software tailored to meet your unique requirements. Our solutions are designed to help businesses automate processes, enhance transparency, and improve efficiency in multi-level marketing.</p>
                                 </div>
                                 <div className="my-5">
-                                    <a className="blue_btn" href="#">Explore MLM Solutions!
-                                        <i className="bi bi-chevron-right"></i>
-                                    </a>
+                                    <BannerButton
+                                        btnTitle="Explore MLM Solutions!"
+                                        blockChainClass="blue_btn"
+                                    />
                                 </div>
                             </div>
                             <div className="col-lg-6 col-md-65 col-sm-12">
@@ -170,7 +172,7 @@ const MlmDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape text-center">
-                                            <FaShieldAlt className='secondary-color' alt='Innovative MLM Business Solutions in Mohali'/>
+                                            <FaShieldAlt className='secondary-color' alt='Innovative MLM Business Solutions in Mohali' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Personalized Features</a>
@@ -183,7 +185,7 @@ const MlmDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <IoIosStopwatch alt='Network Marketing Software Providers in Chandigarh'/>
+                                            <IoIosStopwatch alt='Network Marketing Software Providers in Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Swift Implementation</a>
@@ -196,7 +198,7 @@ const MlmDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <FaQuestionCircle alt='Advanced MLM Software Development in Panchkula'/>
+                                            <FaQuestionCircle alt='Advanced MLM Software Development in Panchkula' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Expert Assistance</a>
@@ -247,7 +249,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <BsFiletypePsd alt='Affordable MLM Software Solutions in Mohali'/>
+                                        <BsFiletypePsd alt='Affordable MLM Software Solutions in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Binary MLM</h3>
                                     <p className="">Binary MLM is one of the most popular compensation plans where participants are rewarded based on two teams, typically left and right. It’s ideal for those looking for balanced team-building strategies.</p>
@@ -256,7 +258,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdMiscellaneousServices alt='Enterprise MLM Platform Development in Chandigarh'/>
+                                        <MdMiscellaneousServices alt='Enterprise MLM Platform Development in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Unilevel MLM</h3>
                                     <p className="">Unilevel MLM offers a straightforward structure where every distributor can have unlimited direct recruits. The system allows easier management of large networks without complexity.</p>
@@ -265,7 +267,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaShopify alt='Reliable MLM Software Company in Panchkula'/>
+                                        <FaShopify alt='Reliable MLM Software Company in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Matrix MLM</h3>
                                     <p className="">Matrix MLM limits the number of recruits per level and structure. It promotes a balanced business network with set placement positions that avoid overcrowding, ideal for structured growth.</p>
@@ -274,7 +276,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdIntegrationInstructions alt='Smart MLM Compensation Plan Software in Mohali'/>
+                                        <MdIntegrationInstructions alt='Smart MLM Compensation Plan Software in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Hybrid MLM</h3>
                                     <p className="">Hybrid MLM combines features from different MLM structures such as Binary and Unilevel. This structure is perfect for businesses seeking flexibility and scalability in their compensation models.</p>
@@ -283,7 +285,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaComputer alt='Seamless MLM Business Automation in Chandigarh'/>
+                                        <FaComputer alt='Seamless MLM Business Automation in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Board MLM</h3>
                                     <p className="">Board MLM focuses on creating teams within a “board” or “matrix” where distributors can advance to higher levels. It is a perfect choice for incentivizing rapid growth and leadership within the network.</p>
@@ -292,7 +294,7 @@ const MlmDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <GrSupport alt='Scalable MLM Software Development in Panchkula'/>
+                                        <GrSupport alt='Scalable MLM Software Development in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Stairstep MLM</h3>
                                     <p className="">Stairstep MLM rewards participants based on their performance and rank advancement. This structure promotes gradual growth and provides long-term incentives for sustained productivity.</p>
@@ -347,7 +349,7 @@ const MlmDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaSearch className="icon-md text-white" altText='Top Multi-Level Marketing Software in Chandigarh'/>
+                                                    <FaSearch className="icon-md text-white" altText='Top Multi-Level Marketing Software in Chandigarh' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">1</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -362,7 +364,7 @@ const MlmDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaBullseye className="icon-md text-white" altText='Custom MLM Software Development in Panchkula'/>
+                                                    <FaBullseye className="icon-md text-white" altText='Custom MLM Software Development in Panchkula' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">2</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -377,7 +379,7 @@ const MlmDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaMugHot className="icon-md text-white" altText='Innovative MLM Business Solutions in Mohali'/>
+                                                    <FaMugHot className="icon-md text-white" altText='Innovative MLM Business Solutions in Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">3</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -392,7 +394,7 @@ const MlmDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaRocket className="icon-md text-white" altText='Network Marketing Software Providers in Chandigarh'/>
+                                                    <FaRocket className="icon-md text-white" altText='Network Marketing Software Providers in Chandigarh' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">4</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>

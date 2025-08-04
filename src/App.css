@@ -170,6 +170,12 @@ h1 {
   top: 70px;
   left: 22px;
 }
+.layerX-img {
+    height: 192px !important;
+    width: 100%;
+    object-position: top;
+    object-fit: cover;
+}
 
 /* ---------------------------------- */
 /*---------- Responsive Media --------*/
@@ -2545,6 +2551,18 @@ html[dir="ltr"] {
 .card_img8 {
   background-color: #2c3971;
 }
+.card_img9 {
+  background-color: #e1c42563;
+}
+.card_child_9{
+  background-color: #c1c1c1;
+}
+.card_img10 {
+  background-color: #f9eae1;
+}
+.card_child_10{
+  background-color:#b98a4f;
+}
 
 .card_img6 {
   background-color: #c11528;
@@ -3486,6 +3504,13 @@ footer a {
 
 .slider_bg5 {
   background-color: #c3caeb;
+}
+.slider_bg6 {
+  background-color: #e1c42563;
+}
+
+.slider_bg7 {
+  background-color: #f9eae1;
 }
 
 .Our_Relationships {
@@ -5761,7 +5786,7 @@ section.bannerMlm .container {
   object-fit: scale-down !important;
 }
 
-.search-engine-button button {
+.search-engine-button  {
   font-size: 21px;
   font-weight: 500;
   background-color: var(--main);
@@ -5770,6 +5795,7 @@ section.bannerMlm .container {
   text-decoration: inherit;
   color: var(--light);
   border: none;
+  
 }
 
 .search-engine_last_row {

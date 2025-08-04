@@ -40,32 +40,32 @@ import Group105518 from '../../Images/mad.webp'
 
 const faqData = [
     {
-      question: "Why should I choose Asvayuk Technologies Private Ltd. for eCommerce website development?",
-      answer: "We offer customized, SEO-friendly, and mobile-responsive eCommerce development services in Chandigarh, ensuring a high-performing online store tailored to your business needs."
+        question: "Why should I choose Asvayuk Technologies Private Ltd. for eCommerce website development?",
+        answer: "We offer customized, SEO-friendly, and mobile-responsive eCommerce development services in Chandigarh, ensuring a high-performing online store tailored to your business needs."
     },
     {
-      question: "What is the estimated time required to develop an eCommerce website?",
-      answer: "The timeline varies based on the project's complexity. On average, it takes 4-6 weeks for a fully functional eCommerce website."
+        question: "What is the estimated time required to develop an eCommerce website?",
+        answer: "The timeline varies based on the project's complexity. On average, it takes 4-6 weeks for a fully functional eCommerce website."
     },
     {
-      question: "Do you provide Shopify website development in Chandigarh?",
-      answer: "Yes, we specialize in Shopify Website Development in Chandigarh to create professional, scalable online stores."
+        question: "Do you provide Shopify website development in Chandigarh?",
+        answer: "Yes, we specialize in Shopify Website Development in Chandigarh to create professional, scalable online stores."
     },
     {
-      question: "Can I integrate multiple payment gateways into my eCommerce website?",
-      answer: "Absolutely! We integrate secure and trusted payment gateways like PayPal, Stripe, Razorpay, and more."
+        question: "Can I integrate multiple payment gateways into my eCommerce website?",
+        answer: "Absolutely! We integrate secure and trusted payment gateways like PayPal, Stripe, Razorpay, and more."
     },
     {
-      question: "Will my website be mobile-friendly?",
-      answer: "Yes, all our eCommerce websites are designed to be fully responsive and work seamlessly on all devices."
+        question: "Will my website be mobile-friendly?",
+        answer: "Yes, all our eCommerce websites are designed to be fully responsive and work seamlessly on all devices."
     },
     {
-      question: "What is the price of developing an eCommerce website?",
-      answer: "The cost varies based on your requirements and features. Contact us for a customized quote."
+        question: "What is the price of developing an eCommerce website?",
+        answer: "The cost varies based on your requirements and features. Contact us for a customized quote."
     }
-  ];
-  
-  
+];
+
+
 
 const ECommerce = () => {
 
@@ -110,7 +110,7 @@ const ECommerce = () => {
                         <Row className='d-flex justify-content-between pt-5  text-center'>
                             <Col lg={2} md={4} sm={6} className="col-6 d-flex flex-column justify-content-center align-items-center">
                                 <div className="blockchain-col-img d-flex text-center">
-                                    <img src={Group_652} className="img-fluid" alt='Ecommerce Website Development Company in Chandigarh'/>
+                                    <img src={Group_652} className="img-fluid" alt='Ecommerce Website Development Company in Chandigarh' />
                                 </div>
                                 <div className="blockchain-col-text mt-3">
                                     <p className="text-center">Easy To Use
@@ -120,7 +120,7 @@ const ECommerce = () => {
                             </Col>
                             <Col lg={2} md={4} sm={6} className="col-6 d-flex flex-column justify-content-center align-items-center">
                                 <div className="blockchain-col-img d-flex text-center">
-                                    <img src={Group_859} className="img-fluid" alt='Professional Ecommerce Website Builders in Chandigarh'/>
+                                    <img src={Group_859} className="img-fluid" alt='Professional Ecommerce Website Builders in Chandigarh' />
                                 </div>
                                 <div className="blockchain-col-text mt-3">
                                     <p className="text-center">Fully Customized
@@ -130,7 +130,7 @@ const ECommerce = () => {
                             </Col>
                             <Col lg={2} md={4} sm={6} className="col-6 d-flex flex-column justify-content-center align-items-center">
                                 <div className="blockchain-col-img d-flex text-center">
-                                    <img src={Group_105519} className="img-fluid" alt='website designing services in Chandigarh'/>
+                                    <img src={Group_105519} className="img-fluid" alt='website designing services in Chandigarh' />
                                 </div>
                                 <div className="blockchain-col-text mt-3">
                                     <p className="text-center">Feature Rich</p>
@@ -138,7 +138,7 @@ const ECommerce = () => {
                             </Col>
                             <Col lg={2} md={4} sm={6} className="col-6 d-flex flex-column justify-content-center align-items-center">
                                 <div className="blockchain-col-img d-flex text-center">
-                                    <img src={Group_649} className="img-fluid" alt='e commerce website provider chandigarh'/>
+                                    <img src={Group_649} className="img-fluid" alt='e commerce website provider chandigarh' />
                                 </div>
                                 <div className="blockchain-col-text mt-3">
                                     <p className="text-center">Highly Secured</p>
@@ -146,7 +146,7 @@ const ECommerce = () => {
                             </Col>
                             <Col lg={2} md={4} sm={6} className="col-6 d-flex flex-column justify-content-center align-items-center">
                                 <div className="blockchain-col-img d-flex text-center">
-                                    <img src={Group_650} className="img-fluid" alt='e-commerce development business in Chandigarh'/>
+                                    <img src={Group_650} className="img-fluid" alt='e-commerce development business in Chandigarh' />
                                 </div>
                                 <div className="blockchain-col-text mt-3">
                                     <p className="text-center">Extremely Affordable</p>
@@ -161,7 +161,7 @@ const ECommerce = () => {
                     <div className="container">
                         <div className="col-12">
                             <div className="peformance_card2_heading text-center">
-                                <h1 className='fw-semibold pb-2'>Our eCommerce <br/>
+                                <h1 className='fw-semibold pb-2'>Our eCommerce <br />
                                     Development Services
                                 </h1>
                                 <p className="mt-3">Crafting Digital Success for Your Business</p>
@@ -170,7 +170,7 @@ const ECommerce = () => {
                                 <div className="row">
                                     <div className="col-lg-4 pb-4 d-flex">
                                         <ServicesCard ServiceCardImg={c11} altText="website designing services in Chandigarh" cardHeading='Custom eCommerce Design & Development' cardParaGraph='Tailored eCommerce solutions that reflect your brand’s identity, designed to enhance user experience and maximize conversions.' />
-                                    </div> 
+                                    </div>
                                     <div className="col-lg-4 pb-4 d-flex">
                                         <ServicesCard ServiceCardImg={c12} altText="Professional Ecommerce Website Builders in Chandigarh" cardHeading='Shopify and Magento Store Setup' cardParaGraph='Seamless Shopify and Magento store setup, crafted for efficient operations and a smooth shopping experience.' />
                                     </div>
@@ -206,24 +206,27 @@ const ECommerce = () => {
                         <Row>
                             <div className="readTransform_content text-center">
                                 <h1 className="pb-4 mb-0 fw-semibold">
-                                Want Clean, Attractive, and Seamless eCommerce Solutions?
+                                    Want Clean, Attractive, and Seamless eCommerce Solutions?
                                 </h1>
-                                <div className="btnHome bg-white d-inline-block text-dark px-4 py-3 fs-5 rounded-1 fw-medium">
-                                    <Link to="/contact-us">
-                                        <span>Let's Discuss</span>
-                                    </Link>
+                                <div >
+
+                                    <BannerButton
+                                        btnTitle="Let's Discuss"
+                                        blockChainClass="btnHome bg-white d-inline-block text-dark px-4 py-3 fs-5 rounded-1 fw-medium"
+                                    />
                                 </div>
+
                             </div>
                         </Row>
                     </Container>
                 </section>
 
                 <Experience expTitle={<>Why Choose Us as Your eCommerce Website Provider in Chandigarh?</>}
-                    ExpPara='From sparking innovative ideas to transforming them into market-ready products, our extensive range of solutions is crafted to enhance your business value.' 
+                    ExpPara='From sparking innovative ideas to transforming them into market-ready products, our extensive range of solutions is crafted to enhance your business value.'
                     point1='Custom eCommerce Solutions'
-                    pointPara1='We offer personalized website development that suits your business model and target audience.' 
-                    point2='SEO-Optimized Websites' pointPara2='Our websites are built with SEO best practices, ensuring higher search rankings and better visibility.' 
-                    point3='Mobile-Friendly Designs' pointPara3='We create responsive designs to enhance user experience on all devices' 
+                    pointPara1='We offer personalized website development that suits your business model and target audience.'
+                    point2='SEO-Optimized Websites' pointPara2='Our websites are built with SEO best practices, ensuring higher search rankings and better visibility.'
+                    point3='Mobile-Friendly Designs' pointPara3='We create responsive designs to enhance user experience on all devices'
                     point4='24/7 Support & Maintenance' pointPara4='Reliable support and updates to keep your website running smoothly.'
                     altTags={{
                         group1: "Professional Ecommerce Website Builders in Chandigarh",
@@ -232,19 +235,19 @@ const ECommerce = () => {
                         group4: "ecommerce development services in Chandigarh",
                         mockups: "Professional Ecommerce Website Builders in Chandigarh",
                         whiteLogo: "Ecommerce Website designing Company Chandigarh"
-                    }} 
-                                        />
+                    }}
+                />
 
-                  <KeyPointSection keyHeading={<>Benefits of eCommerce Development for Your Business</>}
+                <KeyPointSection keyHeading={<>Benefits of eCommerce Development for Your Business</>}
                     keyPara={<>The e-commerce industry is growing rapidly, and businesses need a professional e-commerce development business in Chandigarh to thrive.
-                    As a leading eCommerce Website Designing Company Chandigarh, here are some benefits of having an online store :</>}
+                        As a leading eCommerce Website Designing Company Chandigarh, here are some benefits of having an online store :</>}
                     keyPoint1='Global Reach'
                     keyPoint2='24/7 Availability'
                     keyPoint3='Cost-Effective'
                     keyPoint4='Better Customer Insights'
                     keyPoint5='Higher Conversion Rates'
                     url="/contact-us" btnTitle="Request Consultation"
-                    Group105518={Group105518} 
+                    Group105518={Group105518}
                     altTags={{
                         check1: "e commerce website provider chandigarh",
                         check2: "E-commerce in Chandigarh",
@@ -253,34 +256,34 @@ const ECommerce = () => {
                         check5: "Magento Ecommerce Development in Chandigarh",
                         Group105518: "Ecommerce Website designing Company Chandigarh"
                     }}
-                    />
+                />
 
-                    <section className="performance_card2">
-                            <div className="container">
-                                <div className="col-12">
-                                    <div className="Experienceg_title text-center">
-                                        <div>
-                                            <h2 className="fw-bold mb-4">Transform Your Business with a Leading eCommerce Website Designing Company in Chandigarh</h2>
+                <section className="performance_card2">
+                    <div className="container">
+                        <div className="col-12">
+                            <div className="Experienceg_title text-center">
+                                <div>
+                                    <h2 className="fw-bold mb-4">Transform Your Business with a Leading eCommerce Website Designing Company in Chandigarh</h2>
+                                </div>
+                            </div>
+                            <div className="performance_card2_inner-sec mt-5">
+                                <div className="row">
+                                    <div className="ecommerce_cards d-lg-flex justify-content-center gap-4 d-block">
+                                        <div className="col-lg-4 pb-4 d-flex">
+                                            <ServicesCard ServiceCardImg={c14} altText='Ecommerce Website Development Company in Chandigarh' cardHeading='Best eCommerce Website Designing Company in Chandigarh' cardParaGraph={<>Asvayuk Technologies Private Ltd. is a top-rated eCommerce Website Designing Company in Chandigarh, providing cutting-edge solutions to help businesses build a strong online presence. Whether a startup or an established brand, our expert team ensures a seamless shopping experience for your customers.</>} />
                                         </div>
-                                    </div>
-                                    <div className="performance_card2_inner-sec mt-5">
-                                        <div className="row">
-                                          <div className="ecommerce_cards d-lg-flex justify-content-center gap-4 d-block">
-                                                <div className="col-lg-4 pb-4 d-flex">
-                                                    <ServicesCard ServiceCardImg={c14} altText='Ecommerce Website Development Company in Chandigarh' cardHeading='Best eCommerce Website Designing Company in Chandigarh' cardParaGraph={<>Asvayuk Technologies Private Ltd. is a top-rated eCommerce Website Designing Company in Chandigarh, providing cutting-edge solutions to help businesses build a strong online presence. Whether a startup or an established brand, our expert team ensures a seamless shopping experience for your customers.</>} />
-                                                </div>
-                                                <div className="col-lg-4 pb-4 d-flex">
-                                                    <ServicesCard ServiceCardImg={c15} altText='Ecommerce Website designing Company Chandigarh' cardHeading='Expert eCommerce Website Designing & Development in Chandigarh' cardParaGraph={<>We design and develop feature-rich, secure, and user-friendly eCommerce websites tailored to your business needs. As a trusted eCommerce Website Designing Company in Chandigarh, we specialize in Shopify, Magento, WooCommerce, and custom-built platforms for maximum scalability and performance.</>} />
-                                                </div>
-                                                <div className="col-lg-4 pb-4 d-flex">
-                                                    <ServicesCard ServiceCardImg={c16} altText='Professional Ecommerce Website Builders in Chandigarh' cardHeading='Leading eCommerce Website Development Company in Chandigarh' cardParaGraph={<>Looking for a reliable eCommerce Website Development Company in Chandigarh? Asvayuk Technologies Private Ltd. specializes in creating high-performance, secure, and scalable online stores. Let’s build your dream eCommerce website with seamless functionality, mobile responsiveness, and advanced features to elevate your business to new heights.</>} />
-                                                </div>
-                                          </div>
+                                        <div className="col-lg-4 pb-4 d-flex">
+                                            <ServicesCard ServiceCardImg={c15} altText='Ecommerce Website designing Company Chandigarh' cardHeading='Expert eCommerce Website Designing & Development in Chandigarh' cardParaGraph={<>We design and develop feature-rich, secure, and user-friendly eCommerce websites tailored to your business needs. As a trusted eCommerce Website Designing Company in Chandigarh, we specialize in Shopify, Magento, WooCommerce, and custom-built platforms for maximum scalability and performance.</>} />
+                                        </div>
+                                        <div className="col-lg-4 pb-4 d-flex">
+                                            <ServicesCard ServiceCardImg={c16} altText='Professional Ecommerce Website Builders in Chandigarh' cardHeading='Leading eCommerce Website Development Company in Chandigarh' cardParaGraph={<>Looking for a reliable eCommerce Website Development Company in Chandigarh? Asvayuk Technologies Private Ltd. specializes in creating high-performance, secure, and scalable online stores. Let’s build your dream eCommerce website with seamless functionality, mobile responsiveness, and advanced features to elevate your business to new heights.</>} />
                                         </div>
                                     </div>
                                 </div>
                             </div>
-                    </section>
+                        </div>
+                    </div>
+                </section>
 
                 <section className="caseStuides ">
                     <Container>

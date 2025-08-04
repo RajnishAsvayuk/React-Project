@@ -20,6 +20,7 @@ import work3 from '../../Images/NativeImg3.jpg'
 import NativeMainBan from '../../Images/ReactNativeBanner.webp'
 import ReactNativeSmallBan2 from '../../Images/ReactNativeSmallBan2.png'
 import ReactNativeSmallBan3 from '../../Images/ReactNativeSmallBan3.png'
+import BannerButton from '../BannerBtn/BannerButton.jsx';
 
 
 const faqData = [
@@ -146,9 +147,12 @@ const React_Native = () => {
                                             <p className="my-3">If you are looking to hire React Native developers Chandigarh, look no further than Asvayuk Technologies Private Ltd . Our team of <br/>React Native app development experts Chandigarh will work closely with you to bring your mobile app ideas to life, ensuring that your app is both innovative and functional. Reach out to us today and start building the next big app with one of the best React Native development agencies Chandigarh.</p>
                                         </div>
                                         <div className="my-5">
-                                            <a className="blue_btn" href="#">Explore React Native Solutions!
-                                                <i className="bi bi-chevron-right"></i>
-                                            </a>
+                                           
+                                            <BannerButton
+                                        btnTitle="Explore React Native Solutions!"
+                                        blockChainClass="blue_btn"
+
+                                    />
                                         </div>
                                     </div>
                                     <div className="col-lg-6 col-md-65 col-sm-12">

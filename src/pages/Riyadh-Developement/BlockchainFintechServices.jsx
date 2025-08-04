@@ -195,7 +195,7 @@ const BlockchainFintechServices = () => {
                   </p>
 
                   <BannerButton
-                    btnTitle="Get Your Free Consultation"
+                    btnTitle="Free Consultation"
                     url="/contact-us"
                   />
                 </div>

@@ -18,36 +18,37 @@ import { IoIosStopwatch } from 'react-icons/io';
 import Meta_Component from '../Meta_Component/Meta_Component';
 import PortfolioItem from '../PortfolioItem/PortfolioItem';
 import FAQAccordion from '../../accordian/FAQAccordion';
+import BannerButton from '../BannerBtn/BannerButton';
 
 
 const faqData = [
     {
-      question: "Why should I choose Blockchain Software for my business?",
-      answer:
-        "Blockchain technology can enhance your business’s security, transparency, and efficiency by decentralizing data management. It provides a secure and tamper-proof system for transactions, ideal for industries like finance, healthcare, and logistics.",
+        question: "Why should I choose Blockchain Software for my business?",
+        answer:
+            "Blockchain technology can enhance your business’s security, transparency, and efficiency by decentralizing data management. It provides a secure and tamper-proof system for transactions, ideal for industries like finance, healthcare, and logistics.",
     },
     {
-      question: "How can a professional blockchain developer help my business grow?",
-      answer:
-        "A professional blockchain developer can guide you through integrating blockchain technology into your business model, optimizing the process, and enhancing user experience. Whether creating smart contracts, custom tokens, or secure transaction systems, an expert will ensure scalability and security.",
+        question: "How can a professional blockchain developer help my business grow?",
+        answer:
+            "A professional blockchain developer can guide you through integrating blockchain technology into your business model, optimizing the process, and enhancing user experience. Whether creating smart contracts, custom tokens, or secure transaction systems, an expert will ensure scalability and security.",
     },
     {
-      question: "What is the cost of blockchain software development and its features?",
-      answer:
-        "The cost of blockchain software development varies based on features like smart contract integration, consensus mechanism, security protocols, and scalability. Contact us for a personalized quote tailored to your needs.",
+        question: "What is the cost of blockchain software development and its features?",
+        answer:
+            "The cost of blockchain software development varies based on features like smart contract integration, consensus mechanism, security protocols, and scalability. Contact us for a personalized quote tailored to your needs.",
     },
     {
-      question: "Can your blockchain software be integrated with other tools and platforms?",
-      answer:
-        "Yes, our blockchain solutions can integrate with other tools and platforms such as payment systems, third-party APIs, and legacy applications to provide a seamless experience and enhanced functionality.",
+        question: "Can your blockchain software be integrated with other tools and platforms?",
+        answer:
+            "Yes, our blockchain solutions can integrate with other tools and platforms such as payment systems, third-party APIs, and legacy applications to provide a seamless experience and enhanced functionality.",
     },
     {
-      question: "Do you provide post-launch support for blockchain software?",
-      answer:
-        "Yes, we offer full post-launch support to ensure the ongoing performance, security, and updates for your blockchain system. Our team ensures everything runs smoothly even after the launch.",
+        question: "Do you provide post-launch support for blockchain software?",
+        answer:
+            "Yes, we offer full post-launch support to ensure the ongoing performance, security, and updates for your blockchain system. Our team ensures everything runs smoothly even after the launch.",
     },
-  ];
-  
+];
+
 
 const BlockchainDeveloper = () => {
     return (
@@ -147,9 +148,10 @@ const BlockchainDeveloper = () => {
                                     <p className="my-3">Asvayuk Technologies is a leader in blockchain development, offering custom solutions to transform businesses. From smart contracts to decentralized applications, we bring innovation and security to every project.</p>
                                 </div>
                                 <div className="my-5">
-                                    <a className="blue_btn" href="#">Explore Blockchain Solutions!
-                                        <i className="bi bi-chevron-right"></i>
-                                    </a>
+                                    <BannerButton
+                                        btnTitle="Explore Blockchain Solutions!"
+                                        blockChainClass="blue_btn"
+                                    />
                                 </div>
                             </div>
                             <div className="col-lg-6 col-md-65 col-sm-12">
@@ -173,7 +175,7 @@ const BlockchainDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape text-center">
-                                            <FaShieldAlt className='secondary-color' alt='Leading Blockchain Development Company in Panchkula'/>
+                                            <FaShieldAlt className='secondary-color' alt='Leading Blockchain Development Company in Panchkula' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Expert Blockchain Developers</a>
@@ -186,7 +188,7 @@ const BlockchainDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <IoIosStopwatch alt='Custom Blockchain App Development in Chandigarh'/>
+                                            <IoIosStopwatch alt='Custom Blockchain App Development in Chandigarh' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">Custom Solutions for Your Business</a>
@@ -199,7 +201,7 @@ const BlockchainDeveloper = () => {
                                 <div className="single-features-light text-center">
                                     <div className="move">
                                         <div className="shape">
-                                            <FaQuestionCircle alt='Leading Blockchain Development Company in Panchkula'/>
+                                            <FaQuestionCircle alt='Leading Blockchain Development Company in Panchkula' />
                                         </div>
                                         <h3 className="font_22 font_weight_extra_bold">
                                             <a href="javascript:;">24/7 Customer Support</a>
@@ -250,7 +252,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <BsFiletypePsd alt='Leading Blockchain Development Company in Panchkula'/>
+                                        <BsFiletypePsd alt='Leading Blockchain Development Company in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Core Blockchain Developers</h3>
                                     <p>Focus on the architecture and design of blockchain systems. Responsible for developing and maintaining the blockchain protocol. Work on consensus algorithms, network architecture, and security features.</p>
@@ -259,7 +261,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdMiscellaneousServices alt='Expert Blockchain Solutions in Mohali'/>
+                                        <MdMiscellaneousServices alt='Expert Blockchain Solutions in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Blockchain Software Developers</h3>
                                     <p>We provide seamless blockchain integration with your existing systems, ensuring enhanced security, scalability, and performance for your business.</p>
@@ -268,7 +270,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaShopify alt='Innovative Web3 & Blockchain Development in Mohali'/>
+                                        <FaShopify alt='Innovative Web3 & Blockchain Development in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Blockchain Security Engineers</h3>
                                     <p>Focus on securing blockchain platforms and applications. Perform audits, penetration tests, and vulnerability assessments. Expertise in cryptography, secure coding practices, and risk mitigation.</p>
@@ -277,7 +279,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <MdIntegrationInstructions alt='Blockchain-Powered Software Development in Panchkula'/>
+                                        <MdIntegrationInstructions alt='Blockchain-Powered Software Development in Panchkula' />
                                     </div>
                                     <h3 className="color_343a40">Smart Contract Developers</h3>
                                     <p>Specialize in writing, testing, and deploying smart contracts. Ensure contracts are secure, efficient, and error-free. Often work with specific programming languages like Solidity or Vyper.</p>
@@ -286,7 +288,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <FaComputer alt='Enterprise Blockchain Solutions in Chandigarh'/>
+                                        <FaComputer alt='Enterprise Blockchain Solutions in Chandigarh' />
                                     </div>
                                     <h3 className="color_343a40">Frontend Blockchain Developers</h3>
                                     <p>Focus on user interfaces for blockchain applications. Ensure seamless interaction between users and the blockchain. Skilled in JavaScript, React, or Angular for web development.</p>
@@ -295,7 +297,7 @@ const BlockchainDeveloper = () => {
                             <div className="col-lg-4 col-md-6">
                                 <div className="service-box position-relative">
                                     <div className='service-icon'>
-                                        <GrSupport alt='Top Blockchain Consulting Services in Mohali'/>
+                                        <GrSupport alt='Top Blockchain Consulting Services in Mohali' />
                                     </div>
                                     <h3 className="color_343a40">Backend Blockchain Developers</h3>
                                     <p>Manage servers, databases, and APIs connecting to the blockchain. Ensure smooth integration of blockchain systems with existing infrastructure. Often proficient in Node.js, Python, or Go.</p>
@@ -349,7 +351,7 @@ const BlockchainDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaSearch className="icon-md text-white" alt='Custom Blockchain App Development in Chandigarh'/>
+                                                    <FaSearch className="icon-md text-white" alt='Custom Blockchain App Development in Chandigarh' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">1</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -364,7 +366,7 @@ const BlockchainDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaBullseye className="icon-md text-white" alt='Expert Blockchain Solutions in Mohali'/>
+                                                    <FaBullseye className="icon-md text-white" alt='Expert Blockchain Solutions in Mohali' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">2</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -379,7 +381,7 @@ const BlockchainDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaMugHot className="icon-md text-white" alt='Leading Blockchain Development Company in Panchkula'/>
+                                                    <FaMugHot className="icon-md text-white" alt='Leading Blockchain Development Company in Panchkula' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">3</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -394,7 +396,7 @@ const BlockchainDeveloper = () => {
                                         <Col lg={3} md={6} sm={12}>
                                             <div className="single-work-process position-relative">
                                                 <div className="work-process-icon-wrap bg_blue position-relative d-inline-block">
-                                                    <FaRocket className="icon-md text-white" alt='Best Blockchain Developers in Chandigarh'/>
+                                                    <FaRocket className="icon-md text-white" alt='Best Blockchain Developers in Chandigarh' />
                                                     <span className="process-step bg_white color-primary shadow-sm color_blue">4</span>
                                                 </div>
                                                 <span className="work-process-divider"></span>
@@ -412,7 +414,7 @@ const BlockchainDeveloper = () => {
                         </Row>
                     </Container>
                 </section>
-             <FAQAccordion title="Frequently Asked Questions (FAQs) About Blockchain Development" faqs={faqData} />
+                <FAQAccordion title="Frequently Asked Questions (FAQs) About Blockchain Development" faqs={faqData} />
             </main>
         </>
     )

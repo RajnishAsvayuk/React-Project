@@ -544,22 +544,11 @@ const SoftwareDevelopments = () => {
               </Row>
 
               <div className="text-center mt-4">
-                <Button className="common__btn py-3 px-5">
-                  <span className="fs-6">Consult Our Software Experts</span>{" "}
-                  <svg
-                    width="13px"
-                    height="10px"
-                    viewBox="0 0 13 10"
-                    className="ms-2"
-                  >
-                    <polyline
-                      points="8 1 12 5 8 9"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    />
-                  </svg>
-                </Button>
+                <BannerButton
+                                                        btnTitle="Consult Our Software Experts"
+                                                        blockChainClass="blue_btn"
+                                                    />
+                 
               </div>
             </div>
           </div>

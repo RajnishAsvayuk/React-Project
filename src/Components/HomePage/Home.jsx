@@ -41,11 +41,10 @@ import kreLogo from '../../Images/kre.webp';
 import rel1 from '../../Images/rel1.webp';
 import rel2 from '../../Images/rel2.webp';
 import rel3 from '../../Images/rel3.webp';
-import rel4 from '../../Images/rel4.webp';
 import rel5 from '../../Images/rel5.webp';
 import rel6 from '../../Images/rel6.webp';
 import rel7 from '../../Images/rel7.webp';
-import rel8 from '../../Images/rel8.webp';
+
 import rel9 from '../../Images/rel9.webp';
 import rel10 from '../../Images/rel10.webp';
 import rel11 from '../../Images/rel11.webp';
@@ -69,8 +68,10 @@ import w9 from '../../Images/w-8.webp';
 import w10 from '../../Images/w-9.webp';    
 import w11 from '../../Images/w-10.webp';    
 import w12 from '../../Images/w-11.webp';    
-
-     
+import layerx from '../../Images/layerX.webp';
+import btCash from '../../Images/btCash.webp';
+import layerlogo from '../../Images/layerLogo.jpg';
+     import l1 from '../../Images/l1.webp';
 import 'swiper/css';
 import { Navigation, Scrollbar, Autoplay } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -448,6 +449,29 @@ function Home() {
                                                 <div className="caseStuides_para">
                                                     <p className="mb-0 pb-1"><Link to="/case-studies/quadlock">Website Development</Link></p>
                                                     <h5><Link to="/case-studies/quadlock">Quadlockcase</Link></h5>
+                                                </div>
+                                            </div>
+                                        </SwiperSlide>
+
+                                        <SwiperSlide>
+                                            <div className="caseStuides_MainContent rounded-4 overflow-hidden bg-light">
+                                                <div>
+                                                    <Link to="/case-studies/layerx"><img src={layerx} alt="Affordable Magento Development Chandigarh" className="img-fluid layerX-img"  /></Link>
+                                                </div>
+                                                <div className="caseStuides_para">
+                                                    <p className="mb-0 pb-1"><Link to="/case-studies/leyerx">Website Development</Link></p>
+                                                    <h5><Link to="/case-studies/layerx">LayerX</Link></h5>
+                                                </div>
+                                            </div>
+                                        </SwiperSlide>
+                                        <SwiperSlide>
+                                            <div className="caseStuides_MainContent rounded-4 overflow-hidden bg-light">
+                                                <div>
+                                                    <Link to="/case-studies/opensea"><img src={btCash} alt="Affordable Magento Development Chandigarh" className="img-fluid layerX-img"  /></Link>
+                                                </div>
+                                                <div className="caseStuides_para">
+                                                    <p className="mb-0 pb-1"><Link to="/case-studies/opensea">Website Development</Link></p>
+                                                    <h5><Link to="/case-studies/opensea">Openseacap</Link></h5>
                                                 </div>
                                             </div>
                                         </SwiperSlide>
@@ -850,6 +874,76 @@ function Home() {
                                     </div>
                                 </div>
                             </SwiperSlide>
+
+                             <SwiperSlide className='slider_bg6 slider_bg'>
+                                <div className="row align-items-center">
+                                    <div className="col-lg-6 col-md-6 col-12 col-sm-12">
+                                        <div className="fullcase_details">
+                                            <div className="fullCaseStudy_slider_logo">
+                                                <img src={layerlogo} alt="Magento Web development provider in chandigarh" className='slider_bg3_logo' />
+                                            </div>
+                                            <div className="fullCaseStudy_textContent py-4">
+                                                <h2 className="fw-semibold lh-base">Welcome To LayerEx – Your Gateway To Seamless Crypto Trading!
+
+</h2>
+                                                <div className="subfullCaseStudy d-flex gap-3 py-4">
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>UI/UX</span>
+                                                    </div>
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>E-commerce</span>
+                                                    </div>
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>Shopify</span>
+                                                    </div>
+                                                </div>
+                                                <p className="fullcase_para pb-4">Take your first step into the future of finance—sign up today and start trading!</p>
+                                                <Link to="/case-studies" className="fullCaseStudy_url">Read Full Case Study
+                                                    <FaArrowRightLong className='mx-3' /></Link>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-6 col-md-6 col-12 col-sm-12 d-flex justify-content-center justify-content-lg-end justifyconent align-items-center">
+                                        <div className="fullCaseStudy_img">
+                                            <img src={layerx} alt="blockchain app development services chandigarh" className="w-100" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
+
+                             <SwiperSlide className='slider_bg7 slider_bg'>
+                                <div className="row align-items-center">
+                                    <div className="col-lg-6 col-md-6 col-12 col-sm-12">
+                                        <div className="fullcase_details">
+                                            <div className="fullCaseStudy_slider_logo">
+                                                <img src={rel20} alt="Magento Web development provider in chandigarh" className='slider_bg3_logo' />
+                                            </div>
+                                            <div className="fullCaseStudy_textContent py-4">
+                                                <h2 className="fw-semibold lh-base">MTHT Token Listing</h2>
+                                                <div className="subfullCaseStudy d-flex gap-3 py-4">
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>UI/UX</span>
+                                                    </div>
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>E-commerce</span>
+                                                    </div>
+                                                    <div className="bg-dark text-white py-1 px-2 rounded-2">
+                                                        <span>Shopify</span>
+                                                    </div>
+                                                </div>
+                                                <p className="fullcase_para pb-4">Be part of the next big leap in decentralized finance – MTHT goes live! Unlock premium opportunities with OpenSeaCap.</p>
+                                                <Link to="/case-studies" className="fullCaseStudy_url">Read Full Case Study
+                                                    <FaArrowRightLong className='mx-3' /></Link>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-6 col-md-6 col-12 col-sm-12 d-flex justify-content-center justify-content-lg-end justifyconent align-items-center">
+                                        <div className="fullCaseStudy_img">
+                                            <img src={btCash} alt="blockchain app development services chandigarh" className="w-100" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </SwiperSlide>
                         </Swiper>
                     </div>
                 </section>
@@ -876,11 +970,7 @@ function Home() {
                                     <img src={rel3} alt="Digital marketing experts in Chandigarh" className="img-fluid" />
                                 </div>
                             </div>
-                            <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
-                                <div className='rel-img'>
-                                    <img src={rel4} alt="social media company in chandigarh" className="img-fluid" />
-                                </div>
-                            </div>
+                          
                             <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
                                 <div className='rel-img'>
                                     <img src={rel5} alt="Software Development Company in Chandigarh" className="img-fluid" />
@@ -896,11 +986,7 @@ function Home() {
                                     <img src={rel7} alt="social media marketing in chandigarh" className="img-fluid" />
                                 </div>
                             </div>
-                            <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
-                                <div className='rel-img'>
-                                    <img src={rel8} alt="Shopify web developers in Chandigarh" className="img-fluid" />
-                                </div>
-                            </div>
+                           
                             <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
                                 <div className='rel-img'>
                                     <img src={rel9} alt="Magento Development Services Chandigarh" className="img-fluid" />
@@ -953,7 +1039,7 @@ function Home() {
                             </div>
                             <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
                                 <div className='rel-img'>
-                                    <img src={rel19} alt="Mobile app UI UX development Chandigarh" className="img-fluid" />
+                                    <img src={l1} alt="Mobile app UI UX development Chandigarh" className="img-fluid" />
                                 </div>
                             </div>
                             <div className="rel-imgInfo col-lg-2 col-md-4 col-6 p-md-1">
